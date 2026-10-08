@@ -1,0 +1,116 @@
+{
+  "hero-beachfront": {
+    "width": 1920,
+    "height": 1078,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACwAwCdASoUAAsAPxF4tFGsJyUisAgBgCIJZQC7ACHnLMZYDNAj4AD9/OBNgCyLVGlKFWQqXS9hFmULQgYHC3lkGLaBcZcvRnDooRMTAAA="
+  },
+  "exterior-arrival": {
+    "width": 1920,
+    "height": 1078,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAwCdASoUAAsAPxF0tFEsJqUisAgBgCIJYwC06CEB0g7t1nzEcAAA/c6yWGFxAHB35ntriETmHD9VxnaihKjbNFHYAA=="
+  },
+  "living-room": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAABwAwCdASoUAAsAPxF0slCsJqSisAgBgCIJZQC7AAyeMCQepgAA9wjyZot1PP3mmsS2So3P0j5xgbG2IGeoi4sAAAA="
+  },
+  "dining-kitchen": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAwCdASoUAAsAPxF0sFCsJqSisAgBgCIJZQCdMoACQuOpBcV9HQAAzPXXZV5uoSWvqy8YTfu1z7rUx4cDroR9wZwAAA=="
+  },
+  "master-bedroom": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAACQAwCdASoUAAsAPxF0sVAsJySisAgBgCIJZQC06Ap+CSb3ujuAAIYkhNaZPKnK5AEUATDOs6ObhXAjJuDiAAAA"
+  },
+  "master-bathroom": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACQAwCdASoUAAsAPxF0sFCsJqSisAgBgCIJZQCdAB2g3q4zhNGAAP5jvnpJwZlVUwEmpvm8XEvwQyTAAAA="
+  },
+  "family-room": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAAAwAwCdASoUAAsAPxF4slEsJ6SisAgBgCIJQBOgAVUkiwgAAPyB6Yx4KJxLe/Z1SNY9uYGViFYZEIFGDrsck0Bq5eAAAA=="
+  },
+  "guest-bathroom": {
+    "width": 1920,
+    "height": 1080,
+    "widths": [
+      480,
+      768,
+      1200,
+      1920
+    ],
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAACwAwCdASoUAAsAPxFwsFAsJiSisAgBgCIJYwCdABS8z6H4woGigAD8fhTxsQelUMxqUQVqu8fEmy37Jja7+XqAAAA="
+  },
+  "floor-plans/ground-floor": {
+    "width": 904,
+    "height": 1445,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACQAwCdASoUACAAPxF2s1EsJySiqA1RgCIJaWZAABrdbcgDeGQAAP7ulgrB4SfxBnpzPg36FgyQX80fToV6SJPKgoUAAA==",
+    "format": "webp"
+  },
+  "floor-plans/first-floor": {
+    "width": 904,
+    "height": 1445,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAACwAwCdASoUACAAPvVoqVAqpqQit+gBUB6JaQAAe0A0QgQVuawEAAD+8eBGJ85yLIl72dpS4qU96AowrG5GUgVnX1oULKRysvgAAA==",
+    "format": "webp"
+  },
+  "floor-plans/second-floor": {
+    "width": 904,
+    "height": 1445,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQBACdASoUACAAPw1sr1AsJaQit/VYAYAhiWkAAC34ezBZ41zCGIIVJNmfCwAA/u1I439o75nVyuVL0A/6lq86SCoxVQHNhWtMoGAA",
+    "format": "webp"
+  },
+  "logo-white": {
+    "width": 540,
+    "height": 288
+  },
+  "dld-permit-qr": {
+    "width": 462,
+    "height": 460
+  }
+}
