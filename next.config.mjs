@@ -12,8 +12,11 @@
  * The folder on the server must match exactly — it is case-sensitive.
  */
 const isDev = process.env.NODE_ENV === "development";
-// `npm run dev` serves from the root (http://localhost:3000); builds use the subfolder.
-const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? (isDev ? "" : "/palm-jebelali-villa");
+// Vercel sets VERCEL=1 during its builds; that deployment (palm.nakheel.villas) serves from the root.
+const isVercel = Boolean(process.env.VERCEL);
+// `npm run dev` and Vercel serve from the root; other builds (the WordPress upload) use the subfolder.
+const basePath =
+  process.env.NEXT_PUBLIC_BASE_PATH ?? (isDev || isVercel ? "" : "/palm-jebelali-villa");
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
