@@ -7,7 +7,7 @@ export const listing = {
   meta: {
     title: "Wave Crest · 5 Bedroom Beach Villa — Palm Jebel Ali, Frond A",
     description:
-      "A signature beachfront residence on Frond A of Palm Jebel Ali. 5 bedrooms, 8,368 sq.ft. across a 7,640 sq.ft. plot, direct beachfront. AED 24,500,000.",
+      "A signature beachfront residence on Frond A of Palm Jebel Ali. 5 bedrooms, 8,368 sq.ft. across a 7,640 sq.ft. plot, direct beachfront. Price reduced by AED 1.9M — now AED 22,600,000 (was AED 24,500,000).",
     ogImage: "/images/og-wave-crest.jpg",
   },
 
@@ -16,7 +16,10 @@ export const listing = {
     headline: "Own the Waterfront.",
     sub: "Wave Crest · 5 Bedroom Beach Villa",
     line: "A rare opportunity to own a signature beachfront residence on one of Palm Jebel Ali's most prestigious residential fronds.",
-    price: "AED 24,500,000",
+    price: "AED 22,600,000",
+    /* Price reduction — previous price is shown struck through beside the new one. */
+    previousPrice: "AED 24,500,000",
+    priceBadge: "Price Reduced by AED 1.9M",
     stats: [
       { value: "8,368", unit: "sq.ft.", label: "Property Area" },
       { value: "7,640", unit: "sq.ft.", label: "Plot" },
@@ -270,8 +273,10 @@ export const listing = {
       { label: "Plot Area", value: "7,640 sq.ft." },
       { label: "Position", value: "Direct Beachfront" },
       { label: "Payment Plan", value: "50% Paid · 50% Remaining" },
-      { label: "Asking Price", value: "AED 24,500,000", emphasis: true },
-    ] as ReadonlyArray<{ label: string; value: string; emphasis?: boolean }>,
+      { label: "Previous Price", value: "AED 24,500,000", struck: true },
+      { label: "Price Reduction", value: "− AED 1,900,000" },
+      { label: "Asking Price", value: "AED 22,600,000", emphasis: true },
+    ] as ReadonlyArray<{ label: string; value: string; emphasis?: boolean; struck?: boolean }>,
   },
 
   enquiry: {

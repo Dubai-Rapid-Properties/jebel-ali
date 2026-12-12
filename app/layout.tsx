@@ -95,7 +95,7 @@ const jsonLd = {
   image: ogImageUrl,
   offers: {
     "@type": "Offer",
-    price: 24500000,
+    price: 22600000,
     priceCurrency: "AED",
     availability: "https://schema.org/InStock",
     seller: {

@@ -119,12 +119,18 @@ export default function Hero() {
             {hero.line}
           </p>
 
-          <p
-            className={`mt-7 ${rise} font-serif text-3xl font-light tracking-wide lining-nums tabular-nums sm:mt-8 sm:text-4xl`}
-            style={{ animationDelay: "520ms" }}
-          >
-            {hero.price}
-          </p>
+          <div className={`mt-7 ${rise} sm:mt-8`} style={{ animationDelay: "520ms" }}>
+            <p className="eyebrow inline-block bg-accent px-3 py-1.5 text-ink">
+              {hero.priceBadge}
+            </p>
+            <p className="mt-4 flex flex-wrap items-baseline gap-x-4 gap-y-1 font-serif font-light tracking-wide lining-nums tabular-nums">
+              <span className="text-3xl sm:text-4xl">{hero.price}</span>
+              <s className="text-xl text-white/60 decoration-1 sm:text-2xl">
+                <span className="sr-only">Previously </span>
+                {hero.previousPrice}
+              </s>
+            </p>
+          </div>
 
           <div className={`mt-7 ${rise} sm:mt-9`} style={{ animationDelay: "600ms" }}>
             <a

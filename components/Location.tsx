@@ -266,10 +266,12 @@ export function AtAGlance() {
                   className={
                     row.emphasis
                       ? "font-serif text-2xl font-light text-accent-text sm:text-3xl"
-                      : "font-serif text-xl font-light text-ink sm:text-2xl"
+                      : row.struck
+                        ? "font-serif text-xl font-light text-ink-mute sm:text-2xl"
+                        : "font-serif text-xl font-light text-ink sm:text-2xl"
                   }
                 >
-                  {row.value}
+                  {row.struck ? <s className="decoration-1">{row.value}</s> : row.value}
                 </dd>
               </div>
             ))}
